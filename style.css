@@ -1,0 +1,316 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background: white;
+    color: black;
+}
+.site {
+    min-height: 100vh;
+    background: white;
+}
+h1, h2, h3, h4 {
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+h1 {
+    font-size: 36px;
+}
+h2 {
+    font-size: 26px;
+    color: darkgreen;
+}
+h3 {
+    font-size: 21px;
+}
+h4 {
+    font-size: 18px;
+}
+p {
+    margin: 0 0 15px;
+}
+a {
+    color: blue;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
+button, input, select, textarea {
+    font: inherit;
+}
+:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
+header, footer {
+    padding: 20px;
+    background: navy;
+    color: white;
+    text-align: center;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+nav a {
+    color: white;
+    padding: 5px;
+}
+nav a[aria-current="page"] {
+    font-weight: bold;
+}
+nav a:hover {
+    color: yellow;
+}
+.dark-mode-toggle {
+    padding: 5px 10px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+.theme-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+#theme-toggle:focus-visible ~ .site .dark-mode-toggle {
+    outline: 3px solid orange;
+}
+.hero, .destination-hero, .gallery-hero {
+    background-image: url("hero.jpg");
+    background-position: center;
+    background-size: cover;
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+}
+.hero h1, .destination-hero h1, .gallery-hero h1,
+.hero p, .destination-hero p, .gallery-hero p {
+    background: navy;
+    padding: 10px;
+    max-width: 1000px;
+    margin: 0 auto 10px;
+}
+.home-page .hero {
+    position: relative;
+    min-height: 350px;
+}
+.home-page .hero > img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.hero-text {
+    position: relative;
+}
+.home-page .welcome {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+.container, .destination-container, .gallery-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+.about-page .welcome, .about-info, .bottom,
+.destinations, .destinations-grid, .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+.about-page .welcome > img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.about-page .contact, .about-page .section,
+.destination, .destination-card, .gallery-item, .form-box {
+    background: white;
+    border: 1px solid gray;
+}
+.about-page .contact, .about-page .section {
+    padding: 20px;
+    overflow-wrap: break-word;
+}
+.bottom {
+    grid-template-columns: 1fr 2fr 1fr;
+}
+.destinations {
+    grid-template-columns: 1fr;
+}
+.destination {
+    text-align: center;
+}
+.destination img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+.destination h4 {
+    padding: 10px;
+    margin: 0;
+}
+.destination-card img, .gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.card-text {
+    padding: 20px;
+}
+.gallery-item p {
+    padding: 15px;
+    margin: 0;
+    text-align: center;
+}
+.destination-container > h2, .gallery-section > h2 {
+    text-align: center;
+}
+.destination-search {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+.destination-search select {
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+}
+.search-action, form button {
+    display: inline-block;
+    padding: 10px 15px;
+    background: darkgreen;
+    color: white;
+    border: 1px solid gray;
+    cursor: pointer;
+}
+.search-action:hover, form button:hover {
+    background: green;
+}
+#noResults {
+    display: none;
+}
+.forms-wrapper, .contact-hero {
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+.form-box {
+    padding: 20px;
+    margin-bottom: 25px;
+}
+form label {
+    display: block;
+    margin: 15px 0 5px;
+}
+form input:not([type="hidden"]), form select, form textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid gray;
+    background: white;
+    color: black;
+}
+form textarea {
+    resize: vertical;
+}
+form button {
+    margin-top: 15px;
+}
+.form-notice {
+    margin-top: 15px;
+    font-size: 14px;
+}
+.page-buttons {
+    padding: 20px;
+    text-align: center;
+}
+.page-buttons a {
+    display: inline-block;
+    padding: 8px 20px;
+    margin: 5px;
+    background: navy;
+    color: white;
+}
+footer {
+    font-size: 14px;
+}
+#theme-toggle:checked ~ .site {
+    background: black;
+    color: white;
+}
+#theme-toggle:checked ~ .site h2 {
+    color: lightgreen;
+}
+#theme-toggle:checked ~ .site .contact,
+#theme-toggle:checked ~ .site .section,
+#theme-toggle:checked ~ .site .destination,
+#theme-toggle:checked ~ .site .destination-card,
+#theme-toggle:checked ~ .site .gallery-item,
+#theme-toggle:checked ~ .site .form-box,
+#theme-toggle:checked ~ .site input,
+#theme-toggle:checked ~ .site select,
+#theme-toggle:checked ~ .site textarea {
+    background: black;
+    color: white;
+}
+#theme-toggle:checked ~ .site a {
+    color: lightblue;
+}
+body:has(#searchInput option[value="destination-0"]:checked) .destination-card:not([data-filter="destination-0"]) {
+    display: none;
+}
+body:has(#searchInput option[value="destination-1"]:checked) .destination-card:not([data-filter="destination-1"]) {
+    display: none;
+}
+body:has(#searchInput option[value="destination-2"]:checked) .destination-card:not([data-filter="destination-2"]) {
+    display: none;
+}
+body:has(#searchInput option[value="destination-3"]:checked) .destination-card:not([data-filter="destination-3"]) {
+    display: none;
+}
+body:has(#searchInput option[value="destination-4"]:checked) .destination-card:not([data-filter="destination-4"]) {
+    display: none;
+}
+body:has(#searchInput option[value="destination-5"]:checked) .destination-card:not([data-filter="destination-5"]) {
+    display: none;
+}
+body:has(#searchInput option[value="destination-6"]:checked) .destination-card:not([data-filter="destination-6"]) {
+    display: none;
+}
+body:has(#searchInput option[value="destination-7"]:checked) .destination-card:not([data-filter="destination-7"]) {
+    display: none;
+}
+body:has(#searchInput option[value="destination-8"]:checked) .destination-card:not([data-filter="destination-8"]) {
+    display: none;
+}
+@media (max-width: 800px) {
+    .about-page .welcome, .about-info, .bottom,
+    .destinations-grid, .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    h1 {
+        font-size: 28px;
+    }
+    nav {
+        gap: 8px;
+    }
+    .hero, .destination-hero, .gallery-hero {
+        padding: 40px 15px;
+    }
+}

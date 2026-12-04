@@ -1,0 +1,151 @@
+<!doctype html>
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <link href="style.css" rel="stylesheet" />
+        <title>Destinations | Lesotho Tourism</title>
+    </head>
+    <body class="destination-page">
+        <input
+            aria-label="Toggle dark mode"
+            class="theme-input"
+            id="theme-toggle"
+            type="checkbox"/>
+        <div class="site">
+            <header>
+                <nav aria-label="Main navigation">
+                    <a href="index.html">Home</a>
+                    <a href="index2.html">About Us</a>
+                    <a aria-current="page" href="index3.html">Destinations</a>
+                    <a href="index4.html">Gallery</a>
+                    <a href="index5.html">Contact Us</a>
+                    <label class="dark-mode-toggle" for="theme-toggle">🌙 Dark Mode</label>
+                </nav>
+            </header>
+            <section class="destination-hero">
+                <div>
+                    <h1>Explore Lesotho</h1>
+                    <p>Discover the Beauty of the Mountain Kingdom</p>
+                </div>
+            </section>
+            <section class="destination-search">
+                <h2>Find Your Destination</h2>
+                <p>Search for beautiful places to visit in Lesotho.</p>
+                <select aria-label="Search destinations" id="searchInput">
+                    <option value="all">Search destinations...</option>
+                    <option value="destination-0">Maletsunyane Falls</option>
+                    <option value="destination-1">Botha-Bothe</option>
+                    <option value="destination-2">Thaba Bosiu</option>
+                    <option value="destination-3">Katse Dam</option>
+                    <option value="destination-4">Sehlabathebe National Park</option>
+                    <option value="destination-5">Afriski Mountain Resort</option>
+                    <option value="destination-6">Morija Museum</option>
+                    <option value="destination-7">Bokong Nature Reserve</option>
+                    <option value="destination-8">Liphofung Cave</option>
+                </select>
+                <label class="search-action" for="searchInput">Search</label>
+            </section>
+            <section class="destination-container">
+                <h2>Popular Destinations</h2>
+                <div class="destinations-grid" id="destinationsGrid">
+                    <div
+                        class="destination-card"
+                        data-filter="destination-0"
+                        data-name="Maletsunyane Falls">
+                        <img alt="Maletsunyane Falls" decoding="async" src="maletsunyane.jpg" />
+                        <div class="card-text">
+                            <h3>Maletsunyane Falls</h3>
+                            <p>Discover one of Lesotho's beautiful waterfalls.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="destination-card"
+                        data-filter="destination-1"
+                        data-name="Botha-Bothe">
+                        <img alt="Botha-Bothe" decoding="async" src="butha-bothe.jpg" />
+                        <div class="card-text">
+                            <h3>Botha-Bothe</h3>
+                            <p>Experience Botha-Bothe in Lesotho</p>
+                        </div>
+                    </div>
+                    <div
+                        class="destination-card"
+                        data-filter="destination-2"
+                        data-name="Thaba Bosiu">
+                        <img alt="Thaba Bosiu" decoding="async" src="thababosiu.jpg" />
+                        <div class="card-text">
+                            <h3>Thaba Bosiu</h3>
+                            <p>Explore the history and heritage of Lesotho.</p>
+                        </div>
+                    </div>
+                    <div class="destination-card" data-filter="destination-3" data-name="Katse Dam">
+                        <img alt="Katse Dam" decoding="async" src="katse-dam.jpg" />
+                        <div class="card-text">
+                            <h3>Katse Dam</h3>
+                            <p>Enjoy beautiful lake and mountain views.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="destination-card"
+                        data-filter="destination-4"
+                        data-name="Sehlabathebe National Park">
+                        <img
+                            alt="Sehlabathebe National Park"
+                            decoding="async"
+                            src="sehlabathebe.jpg"/>
+                        <div class="card-text">
+                            <h3>Sehlabathebe National Park</h3>
+                            <p>Discover unique landscapes and natural beauty.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="destination-card"
+                        data-filter="destination-5"
+                        data-name="Afriski Mountain Resort">
+                        <img alt="Afriski" decoding="async" src="afriski.jpg" />
+                        <div class="card-text">
+                            <h3>Afriski Mountain Resort</h3>
+                            <p>Enjoy mountain adventures and scenery.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="destination-card"
+                        data-filter="destination-6"
+                        data-name="Morija Museum">
+                        <img alt="Morija Museum" decoding="async" src="morija.jpg" />
+                        <div class="card-text">
+                            <h3>Morija Museum</h3>
+                            <p>Learn about the history and culture of Lesotho.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="destination-card"
+                        data-filter="destination-7"
+                        data-name="Bokong Nature Reserve">
+                        <img alt="Bokong Nature Reserve" decoding="async" src="bokong.jpg" />
+                        <div class="card-text">
+                            <h3>Bokong Nature Reserve</h3>
+                            <p>Explore beautiful highland scenery and nature.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="destination-card"
+                        data-filter="destination-8"
+                        data-name="Liphofung Cave">
+                        <img alt="Liphofung Cave" decoding="async" src="liphofung.jpg" />
+                        <div class="card-text">
+                            <h3>Liphofung Cave</h3>
+                            <p>Discover rock art and cultural heritage.</p>
+                        </div>
+                    </div>
+                </div>
+                <p id="noResults">No destinations found. Try another name.</p>
+            </section>
+            <div class="page-buttons">
+                <a href="index2.html">Previous</a>
+                <a href="index4.html">Next</a>
+            </div>
+            <footer>@2026 copyright,Rights reserved</footer>
+        </div>
+    </body>
+</html>

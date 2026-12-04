@@ -1,0 +1,163 @@
+<!doctype html>
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <link href="style.css" rel="stylesheet" />
+        <title>Contact &amp; Booking | Lesotho Tourism</title>
+    </head>
+    <body class="contact-page">
+        <input
+            aria-label="Toggle dark mode"
+            class="theme-input"
+            id="theme-toggle"
+            type="checkbox"/>
+        <div class="site">
+            <header>
+                <nav aria-label="Main navigation">
+                    <a href="index.html">Home</a>
+                    <a href="index2.html">About Us</a>
+                    <a href="index3.html">Destinations</a>
+                    <a href="index4.html">Gallery</a>
+                    <a aria-current="page" href="index5.html">Contact Us</a>
+                    <label class="dark-mode-toggle" for="theme-toggle">🌙 Dark Mode</label>
+                </nav>
+            </header>
+            <section class="contact-hero">
+                <h1>Contact Us &amp; Booking</h1>
+                <p>Send a message or fill in the booking form below.</p>
+            </section>
+            <div class="forms-wrapper">
+                <section class="form-box contact-box">
+                    <h2>Contact Us</h2>
+                    <p>Send us a message if you have any questions.</p>
+                    <form
+                        action="mailto:info@lesothotourism.com"
+                        enctype="text/plain"
+                        id="contactForm"
+                        method="post">
+                        <div class="field">
+                            <label for="contactName">Full Name</label><input
+                                autocomplete="name"
+                                id="contactName"
+                                maxlength="100"
+                                name="Full Name"
+                                placeholder="Your name"
+                                required=""
+                                type="text"/>
+                        </div>
+                        <div class="field">
+                            <label for="contactEmail">Email Address</label><input
+                                autocomplete="email"
+                                id="contactEmail"
+                                maxlength="150"
+                                name="Email Address"
+                                placeholder="Your email"
+                                required=""
+                                type="email"/>
+                        </div>
+                        <label for="msgText">Your Message</label>
+                        <textarea
+                            id="msgText"
+                            maxlength="1000"
+                            name="Message"
+                            placeholder="Write your message here..."
+                            required=""
+                            rows="4">
+                        </textarea>
+                        <button type="submit">Send Message</button>
+                        <p class="form-notice">
+                            This opens your email app. Send the email there to complete your
+                            enquiry.
+                        </p>
+                    </form>
+                </section>
+                <section class="form-box booking-box">
+                    <h2>Make a Booking</h2>
+                    <p>Fill in this form to ask for a booking.</p>
+                    <form
+                        action="mailto:info@lesothotourism.com"
+                        enctype="text/plain"
+                        id="bookingForm"
+                        method="post">
+                        <div class="field">
+                            <label for="bName">Full Name</label><input
+                                id="bName"
+                                name="Full Name"
+                                type="text"
+                                placeholder="Your name"
+                                maxlength="100"
+                                autocomplete="name"
+                                required/>
+                        </div>
+                        <div class="field">
+                            <label for="bEmail">Email Address</label><input
+                                id="bEmail"
+                                name="Email Address"
+                                type="email"
+                                placeholder="Your email"
+                                maxlength="150"
+                                autocomplete="email"
+                                required/>
+                        </div>
+                        <div class="field">
+                            <label for="bPlace">Destination</label><select id="bPlace" name="Destination" required>
+                                <option value="">Choose a place</option>
+                                <option value="Maletsunyane Falls">Maletsunyane Falls</option>
+                                <option value="Sani Pass">Sani Pass</option>
+                                <option value="Thaba Bosiu">Thaba Bosiu</option>
+                                <option value="Botha-Bothe">Botha-Bothe</option>
+                                <option value="Katse Dam">Katse Dam</option>
+                                <option value="Sehlabathebe National Park">
+                                    Sehlabathebe National Park
+                                </option>
+                                <option value="Afriski Mountain Resort">
+                                    Afriski Mountain Resort
+                                </option>
+                                <option value="Morija Museum">Morija Museum</option>
+                                <option value="Bokong Nature Reserve">Bokong Nature Reserve</option>
+                                <option value="Liphofung Cave">Liphofung Cave</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="bDate">Visit Date</label><input id="bDate" name="Visit Date" type="date" required />
+                        </div>
+                        <div class="field">
+                            <label for="bGuests">Number of Guests</label><select id="bGuests" name="Number of Guests" required>
+                                <option value="">Choose</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                                <option value="13">13</option>
+                                <option value="14">14</option>
+                                <option value="15">15</option>
+                                <option value="16">16</option>
+                                <option value="17">17</option>
+                                <option value="18">18</option>
+                                <option value="19">19</option>
+                                <option value="20">20</option>
+                            </select>
+                        </div>
+                        <button type="submit">Send Booking</button>
+                        <p class="form-notice">
+                            This opens your email app. Send the email to request your booking. It is
+                            not confirmed automatically.
+                        </p>
+                    </form>
+                </section>
+            </div>
+            <div class="page-buttons">
+                <a href="index4.html">Previous</a>
+            </div>
+            <footer>@2026 copyright,Rights reserved</footer>
+        </div>
+    </body>
+</html>
