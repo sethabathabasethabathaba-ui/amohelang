@@ -94,7 +94,7 @@ nav a:hover {
 }
 .hero h1, .destination-hero h1, .gallery-hero h1,
 .hero p, .destination-hero p, .gallery-hero p {
-    background: navy;
+    background: transparent;
     padding: 10px;
     max-width: 1000px;
     margin: 0 auto 10px;
